@@ -1,0 +1,9 @@
+{
+  "schema": [
+    "by_customer",
+    "by_status"
+  ],
+  "used": [
+    "by_customer"
+  ]
+}
